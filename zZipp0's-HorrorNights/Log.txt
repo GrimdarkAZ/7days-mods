@@ -1,0 +1,75 @@
+⢰⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⠄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⢿⣿⣿⣿⣿⣿⣿⢿⣟⣿⡿⣟⣿⣻⣿⣿⡿⣿⢿⣿⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠈⠛⠛⠓⠛⠛⠚⠛⠛⠛⠛⠛⣻⣽⡾⣷⣿⣻⣿⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⣿⣿⣿⣹⣷⣿⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣿⣿⣿⣿⣿⣿⡟⠒⠠⡀⠀⠐⠂⠀⠀⠀⡄⡄⠀⢂⠀⠰⠀⠀⢆⠔⠈⠉⠈⠁⠢⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡵⣿⣻⣿⣿⣿⣿⠏⢱⠀⠀⠀⠀⡄⠀⠀⡇⠀⢃⠰⠀⠸⠀⡌⠀⡘⠘⠀⠀⠁⠈⡀⠀⡇
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⢮⣿⣿⣟⣯⣿⣷⣿⠀⠰⠀⠀⡀⠀⡇⠀⡆⢡⠀⢸⠀⡆⠀⣆⠇⢠⠃⢰⠀⠀⠣⣀⠀⠉⠁
+⠀⠀⠀⠀⠀⠀⠀⠀⣸⢛⣿⣛⣮⢷⣿⣿⣿⠀⢘⠀⠀⡄⢰⡁⠀⡃⢸⠀⢈⡀⠸⠀⣿⠀⡌⠀⠀⠑⢄⡀⠀⠑⢤⡀
+⠀⠀⠀⠀⠀⠀⠀⡰⣳⣿⢯⣟⡼⣯⣿⣷⢹⠀⢘⠆⠐⡆⢸⢠⣴⣀⣘⡄⠀⡇⠀⣇⠀⢰⠁⠀⢀⠀⣀⠈⠳⡲⣠⣣
+⠀⠀⠀⠀⠀⠀⠀⢤⣿⢯⡿⣾⡽⣿⣿⣥⣿⠀⣸⣿⣧⡇⣾⣸⢯⠷⠮⣁⢀⣣⠀⣯⣄⢸⠀⠀⢸⡀⢢⡀⠀⣷⣴⣿
+⠀⠀⠀⠀⠀⠀⢀⣾⢯⢷⣻⣽⢋⡞⣿⣿⣿⣿⣿⣿⡿⠃⣿⣿⣿⠀⠀⣿⣿⣿⠀⣷⣿⣿⠀⠀⠈⠿⣿⣷⣾⣿⡿⠃
+⠀⠀⠀⠀⠀⣸⢯⣽⣿⣷⣳⡯⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠀⠀⠀
+⠀⠀⠀⠀⠰⠿⣶⣿⢁⡿⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⢰⣿⢣⡿⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⡰⢡⡾⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠐⢠⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠠⠂⠀⠀⠀
+**************************************************************
+*** Version: 1.1.4 ***
+
+- Small bugs fixed
+- Tweaked moon intensity
+
+**************************************************************
+*** Version: 1.1.3 ***
+
+- Compatibility fix (UI temp does not show on 2.4 and older..)
+- Fog fixed (some flickering when it's very dark)
+- UI brightness tweaks
+- Added UI cvars for custom tuning or disabling completely
+**************************************************************
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+****** New version 1.1.0 ******
+
+- Complete 7-day moon phase cycle system (like in vanilla but way more realistic)
+- Phase-locked nights
+- Dynamic fog darkness tied to moon phases
+- Moon-scaled lightning brightness
+- Automatic nighttime UI dimming
+- Enforced brightness/shadow settings
+- Smooth ambient lighting transitions
+- Indoor/outdoor lighting adaptation
+- Performance optimization via frame throttling
+- Incremental transition system
+- Better dawn/dusk blending
+
+
+****** Performance Notes ******
+
+- Negligible FPS impact due to optimized update intervals
+- Dictionary cleanup prevents memory leaks
+- Reflection caching minimizes runtime overhead
+****************************************************************************************************************************************************************
+
+* Version: 1.0.3
+
+- Day light tweaks
+- Night vision tweaks
+- Transition from inside/outside changed			     
+****************************************************************************************************************************************************************	
+
+* Version: 1.0.2
+
+- Night vision goggles fix
+****************************************************************************************************************************************************************
+
+* Version: 1.0.1			     
+					     
+- Reduced fog density on bm	             
+- Moon scaling (moon will be bigger on bm) 
+****************************************************************************************************************************************************************
+
+
+
+
