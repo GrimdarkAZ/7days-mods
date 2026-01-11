@@ -1,0 +1,21 @@
+<configs>
+
+  <!-- Gyrocopter -->
+<set xpath="/items/item[@name='vehicleGyrocopterPlaceable']/effect_group[@name='vehicleGyrocopterPlaceable']/passive_effect[@name='DegradationMax'][@operation='base_set']/@value">30000</set>
+<set xpath="/items/item[@name='vehicleGyrocopterPlaceable']/effect_group/passive_effect[@name='ModSlots' and(@value='4')]/@value">6</set>
+
+  <!-- 4x4 Truck -->
+  <set xpath="/items/item[@name='vehicleTruck4x4Placeable']/effect_group/passive_effect[@name='DegradationMax']/@value">50000</set>
+
+  <!-- Motorcycle -->
+  <set xpath="/items/item[@name='vehicleMotorcyclePlaceable']/effect_group/passive_effect[@name='DegradationMax']/@value">30000</set>
+
+  <!-- Minibike -->
+  <set xpath="/items/item[@name='vehicleMinibikePlaceable']/effect_group/passive_effect[@name='DegradationMax']/@value">18000</set>
+
+  <!-- Bicycle -->
+  <set xpath="/items/item[@name='vehicleBicyclePlaceable']/effect_group/passive_effect[@name='DegradationMax']/@value">7000</set>
+
+
+
+</configs>
